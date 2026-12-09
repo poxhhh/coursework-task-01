@@ -1,7 +1,7 @@
 #pragma once
 #include <iostream>
 #include <numbers>
-#include <string>
+#include <string_view>
 
 namespace eop {
 
@@ -14,7 +14,7 @@ namespace eop {
 	struct Circle : Shape {
 		explicit Circle(double radius) : _radius(radius) {}
 
-		std::string name() { return "Circle EOP"; }
+		std::string_view name() { return "Circle EOP"; }
 		double area() { return std::numbers::pi * _radius * _radius; }
 		double perimeter() { return 2.0 * std::numbers::pi * _radius; }
 
@@ -25,7 +25,7 @@ namespace eop {
 	struct Square : Shape {
 		explicit Square(double side) : _side(side) {}
 
-		std::string name() { return "Square EOP"; }
+		std::string_view name() { return "Square EOP"; }
 		double area() { return _side * _side; }
 		double perimeter() { return 4.0 * _side; }
 

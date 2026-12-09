@@ -1,7 +1,7 @@
 #pragma once
 #include <iostream>
 #include <numbers>
-#include <string>
+#include <string_view>
 
 namespace gof {
 
@@ -12,7 +12,7 @@ namespace gof {
 		virtual ~Shape() = default;
 
 	private:
-		virtual std::string name() = 0;
+		virtual std::string_view name() = 0;
 		virtual double area() = 0;
 		virtual double perimeter() = 0;
 	};
@@ -21,7 +21,7 @@ namespace gof {
 		explicit Circle(double radius) : _radius(radius) {}
 
 	private:
-		std::string name() override { return "Circle GoF"; }
+		std::string_view name() override { return "Circle GoF"; }
 		double area() override { return std::numbers::pi * _radius * _radius; }
 		double perimeter() override { return 2.0 * std::numbers::pi * _radius; }
 
@@ -32,7 +32,7 @@ namespace gof {
 		explicit Square(double side) : _side(side) {}
 
 	private:
-		std::string name() override { return "Square GoF"; }
+		std::string_view name() override { return "Square GoF"; }
 		double area() override { return _side * _side; }
 		double perimeter() override { return 4.0 * _side; }
 
