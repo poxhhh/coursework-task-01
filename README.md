@@ -37,14 +37,14 @@
 **Linux / macOS:**
 
 ```bash
-g++ -std=c++latest -O2 -Wall -Wextra main.cpp -o template_method
+g++ -std=c++23 -O2 -Wall -Wextra main.cpp -o template_method
 ./template_method
 ```
 
 **Windows:**
 
 ```bash
-g++ -std=c++latest -O2 -Wall -Wextra main.cpp -o template_method.exe
+g++ -std=c++23 -O2 -Wall -Wextra main.cpp -o template_method.exe
 .\template_method.exe
 ```
 
@@ -55,13 +55,13 @@ g++ -std=c++latest -O2 -Wall -Wextra main.cpp -o template_method.exe
 **Linux / macOS:**
 
 ```bash
-clang++ -std=c++latest -O2 -Wall -Wextra main.cpp -o template_method
+clang++ -std=c++23 -O2 -Wall -Wextra main.cpp -o template_method
 ./template_method
 ```
 
 **Windows:**
 
 ```bash
-clang++ -std=c++latest -O2 -Wall -Wextra main.cpp -o template_method.exe
+clang++ -std=c++23 -O2 -Wall -Wextra main.cpp -o template_method.exe
 .\template_method.exe
 ```
