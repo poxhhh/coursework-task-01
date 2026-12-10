@@ -11,6 +11,10 @@ namespace crtp {
 			auto& self = static_cast<Derived&>(*this);
 			std::cout << "[" << self.name() << "] area = " << self.area() << ", perimeter = " << self.perimeter() << std::endl;
 		}
+
+	private:
+		Shape() = default;
+		friend Derived;
 	};
 
 	struct Circle : Shape<Circle> {
