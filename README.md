@@ -1,6 +1,5 @@
 # Курсова робота. Завдання 1
 # Статичний поліморфізм через CRTP: від класичних патернів до C++23
-
 Порівняльний аналіз трьох підходів до реалізації поведінкового патерну **Template Method** у C++: класичного варіанту **GoF**, статичного поліморфізму через **CRTP** та підходу **C++23 `deducing this`**.
 
 ## Структура проєкту
@@ -16,36 +15,33 @@
 
 - **GCC** 14+
 - **Clang** 18+
-- **MSVC (Visual Studio 2022)** із параметром **`/std:c++latest`**
+- **MSVC (Visual Studio 2022)**
 
 ## Збірка та запуск
 
 ### Варіант 1. Visual Studio
 
-1. Створіть порожній консольний проєкт C++.
+1. Створіть порожній проєкт C++.
 2. Додайте до нього файли:
    - `main.cpp`
    - `tm_gof.h`
    - `tm_crtp.h`
    - `tm_eop.h`
-3. У **Властивості проєкту → C/C++ → Мова → Стандарт мови C++** виберіть:
-
-```
-Preview - Features from the Latest C++ Working Draft (/std:c++latest)
-```
-
+3. У **Властивості проєкту → C/C++ → Мова → Стандарт мови C++** виберіть **Preview - Features from the Latest C++ Working Draft (/std:c++latest)**
 4. Запустіть програму (**Ctrl + F5**).
 
 ---
 
 ### Варіант 2. GCC
 
+**Linux / macOS:**
+
 ```bash
 g++ -std=c++latest -O2 -Wall -Wextra main.cpp -o template_method
 ./template_method
 ```
 
-**Windows (MinGW):**
+**Windows:**
 
 ```bash
 g++ -std=c++latest -O2 -Wall -Wextra main.cpp -o template_method.exe
@@ -55,6 +51,8 @@ g++ -std=c++latest -O2 -Wall -Wextra main.cpp -o template_method.exe
 ---
 
 ### Варіант 3. Clang
+
+**Linux / macOS:**
 
 ```bash
 clang++ -std=c++latest -O2 -Wall -Wextra main.cpp -o template_method
